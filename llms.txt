@@ -1,0 +1,27 @@
+# St. Augustine Shores
+> Homeowners' association website (design preview) for St. Augustine Shores, a 2,020-acre community established in 1970 on the Intracoastal Waterway (Matanzas River), 4.5 miles south of downtown St. Augustine, Florida. Governed by the St. Augustine Shores Service Corporation; managed by Vesta Property Services.
+
+- HOA office: inside the Riverview Club, 790 Christina Dr, St. Augustine, FL 32086
+- Phone: (904) 797-6441
+- Office hours: Monday–Friday 9 AM–5 PM; closed Saturday and Sunday
+- Google Business Profile: https://www.google.com/maps?cid=14068590733970971992 (cid 14068590733970971992), 4.5 stars from 163 reviews
+- Facebook: https://www.facebook.com/staugustineshoreshoa/
+- Instagram: https://www.instagram.com/staugustineshores/
+
+## Key facts
+- 3,500+ homes, 9,000+ residents, 150+ miles of bike paths and sidewalks, 14 lakes and ponds
+- 500-ft fishing pier with gazebo (Shores residents only; $20 keycard; rod limit 2)
+- 180,000-gallon Riverview pool, open year-round by membership (not heated, no lifeguard). Summer 8 AM–8 PM; other seasons 8 AM–7 PM
+- Riverview Club (since 1981, renovated Oct 2023): 5,520 sq ft Riverview Ballroom (250), Reflections Ballroom (50), Serenity Sitting Room, Live Oak Conference Room, pavilion and grounds rentals
+- Board of Directors meets monthly at 6 PM; seven-member board elected by owners
+
+## Pages
+- [Home](https://rgwebd.github.io/staugustineshores/)
+- [Neighborhood](https://rgwebd.github.io/staugustineshores/neighborhood.html)
+- [Amenities](https://rgwebd.github.io/staugustineshores/amenities.html)
+- [Riverview Club](https://rgwebd.github.io/staugustineshores/riverview-club.html)
+- [Pool & Pier](https://rgwebd.github.io/staugustineshores/pool-pier.html)
+- [Community](https://rgwebd.github.io/staugustineshores/community.html)
+- [HOA Resources](https://rgwebd.github.io/staugustineshores/resources.html)
+- [Gallery](https://rgwebd.github.io/staugustineshores/gallery.html)
+- [Contact](https://rgwebd.github.io/staugustineshores/contact.html)

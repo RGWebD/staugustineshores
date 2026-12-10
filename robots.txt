@@ -1,0 +1,5 @@
+# Design preview: not for indexing
+User-agent: *
+Disallow: /
+
+Sitemap: https://rgwebd.github.io/staugustineshores/sitemap.xml
